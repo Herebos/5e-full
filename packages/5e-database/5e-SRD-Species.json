@@ -1,0 +1,2390 @@
+[
+  {
+    "index": "aarakocra",
+    "name": "Aarakocra",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "flight",
+        "name": "Vol",
+        "desc": "Grâce à vos ailes, vous possédez une vitesse de vol égale à votre vitesse de déplacement au sol. Vous ne pouvez pas utiliser cette vitesse de vol si vous portez une armure intermédiaire ou lourde."
+      },
+      {
+        "index": "talons",
+        "name": "Serres",
+        "desc": "Vos serres vous permettent d'effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d6 + votre modificateur de Force de dégâts tranchants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "wind-caller",
+        "name": "Maître des vents",
+        "desc": "À partir du niveau 3, vous pouvez lancer le sort bourrasque avec ce trait, sans composante matérielle. Une fois le sort lancé de cette manière, vous ne pouvez plus le faire avant d'avoir terminé un repos long. Vous pouvez aussi le lancer en dépensant un emplacement de sort de niveau 2 ou supérieur. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ce sort."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 5
+  },
+  {
+    "index": "aasimar",
+    "name": "Aasimar",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "celestial-resistance",
+        "name": "Résistance céleste",
+        "desc": "Vous avez la résistance aux dégâts nécrotiques et radiants."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "healing-hands",
+        "name": "Mains guérisseuses",
+        "desc": "Par une action, vous touchez une créature et lancez un nombre de d4 égal à votre bonus de maîtrise. La créature récupère un nombre de points de vie égal au total obtenu. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+      },
+      {
+        "index": "light-bearer",
+        "name": "Porteur de lumière",
+        "desc": "Vous connaissez le tour de magie lumière. Le Charisme est votre caractéristique d'incantation pour ce sort."
+      },
+      {
+        "index": "celestial-revelation",
+        "name": "Révélation céleste",
+        "desc": "À partir du niveau 3, vous pouvez vous transformer par une action bonus en choisissant une option à chaque transformation. La transformation dure 1 minute ou jusqu'à ce que vous y mettiez fin (sans action). Une fois transformé, vous ne pouvez plus l'être de nouveau avant d'avoir terminé un repos long. Une fois à chacun de vos tours avant la fin de la transformation, lorsque vous infligez des dégâts à une cible avec une attaque ou un sort, vous pouvez lui infliger des dégâts supplémentaires égaux à votre bonus de maîtrise : des dégâts nécrotiques avec Voile nécrotique ou des dégâts radiants avec Ailes célestes et Radiance intérieure.",
+        "options": [
+          {
+            "index": "heavenly-wings",
+            "name": "Ailes célestes",
+            "desc": "Des ailes spectrales poussent temporairement dans votre dos. Jusqu'à la fin de la transformation, vous avez une vitesse de vol égale à votre vitesse de déplacement."
+          },
+          {
+            "index": "inner-radiance",
+            "name": "Radiance intérieure",
+            "desc": "Une lumière brûlante émane temporairement de vos yeux et de votre bouche. Pendant toute la durée, vous émettez une lumière vive dans un rayon de 3 mètres, puis une lumière faible sur 3 mètres supplémentaires. À la fin de chacun de vos tours, chaque créature située dans un rayon de 3 mètres subit des dégâts radiants égaux à votre bonus de maîtrise."
+          },
+          {
+            "index": "necrotic-shroud",
+            "name": "Voile nécrotique",
+            "desc": "Vos yeux deviennent brièvement des puits de ténèbres et des ailes incapables de voler poussent temporairement dans votre dos. Les créatures qui ne sont pas vos alliées et qui se trouvent dans un rayon de 3 mètres doivent réussir un jet de sauvegarde de Charisme (DD 8 + votre modificateur de Charisme + votre bonus de maîtrise), sans quoi elles sont effrayées jusqu'à la fin de votre prochain tour."
+          }
+        ]
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 186
+  },
+  {
+    "index": "autognome",
+    "name": "Autognome",
+    "type": "Artificiel",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "armored-casing",
+        "name": "Carapace blindée",
+        "desc": "Vous êtes recouvert d'une fine couche de métal ou d'un autre matériau résistant. Tant que vous ne portez pas d'armure, votre classe d'armure de base est de 13 + votre modificateur de Dextérité."
+      },
+      {
+        "index": "built-for-success",
+        "name": "Conçu pour réussir",
+        "desc": "Vous pouvez ajouter 1d4 à un jet d'attaque, un test de caractéristique ou un jet de sauvegarde que vous effectuez. Vous pouvez décider de le faire après avoir vu le résultat du d20, mais avant que les effets du jet ne soient appliqués. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "healing-machine",
+        "name": "Machine guérisseuse",
+        "desc": "Si le sort réparation est lancé sur vous, vous pouvez dépenser un dé de vie, le lancer et récupérer un nombre de points de vie égal au résultat du dé + votre modificateur de Constitution (minimum 1 point de vie). De plus, votre créateur vous a conçu pour bénéficier de plusieurs sorts qui préservent la vie mais n'affectent normalement pas les créatures artificielles : soins, mot de guérison, soins de groupe, mot de guérison de groupe et stabilisation."
+      },
+      {
+        "index": "mechanical-nature",
+        "name": "Nature mécanique",
+        "desc": "Vous avez la résistance aux dégâts de poison et l'immunité aux maladies. Vous avez l'avantage aux jets de sauvegarde contre les états paralysé et empoisonné. Vous n'avez pas besoin de manger, de boire ni de respirer."
+      },
+      {
+        "index": "sentrys-rest",
+        "name": "Repos de sentinelle",
+        "desc": "Lorsque vous prenez un repos long, vous passez au moins 6 heures dans un état inactif et immobile au lieu de dormir. Vous semblez inerte, mais restez conscient."
+      },
+      {
+        "index": "specialized-design",
+        "name": "Conception spécialisée",
+        "desc": "Vous obtenez la maîtrise de deux outils de votre choix figurant dans le Manuel des joueurs."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Astral Adventurer's Guide",
+    "source_page": 11
+  },
+  {
+    "index": "bugbear",
+    "name": "Gobelours",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "goblinoid-creature-type",
+        "name": "Nature gobelinoïde",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un gobelinoïde pour tout prérequis ou effet nécessitant d'être un gobelinoïde."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé qui vous affecte."
+      },
+      {
+        "index": "long-limbed",
+        "name": "Membres démesurés",
+        "desc": "Lorsque vous effectuez une attaque au corps à corps pendant votre tour, votre allonge pour cette attaque augmente de 1,5 mètre."
+      },
+      {
+        "index": "powerful-build",
+        "name": "Carrure puissante",
+        "desc": "Vous êtes considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge ainsi que le poids que vous pouvez pousser, traîner ou soulever."
+      },
+      {
+        "index": "sneaky",
+        "name": "Furtivité",
+        "desc": "Vous maîtrisez la compétence Discrétion. De plus, sans vous faufiler, vous pouvez vous déplacer dans un espace assez grand pour une créature de taille Petite et vous y arrêter."
+      },
+      {
+        "index": "surprise-attack",
+        "name": "Attaque surprise",
+        "desc": "Lorsque vous touchez une créature avec un jet d'attaque, celle-ci subit 2d6 dégâts supplémentaires si elle n'a pas encore joué de tour pendant le combat en cours."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 8
+  },
+  {
+    "index": "centaur",
+    "name": "Centaure",
+    "type": "Fée",
+    "size": "Moyenne",
+    "speed": 12,
+    "traits": [
+      {
+        "index": "charge",
+        "name": "Charge",
+        "desc": "Si vous vous déplacez d'au moins 9 mètres en ligne droite vers une cible, puis la touchez avec une attaque d'arme au corps à corps pendant le même tour, vous pouvez immédiatement enchaîner avec une action bonus pour attaquer cette cible avec vos sabots."
+      },
+      {
+        "index": "equine-build",
+        "name": "Construction équine",
+        "desc": "Vous êtes considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge ainsi que le poids que vous pouvez pousser ou traîner. De plus, les escalades nécessitant l'usage des mains et des pieds sont particulièrement difficiles pour vous en raison de vos jambes équines. Pour chaque 0,3 mètre parcouru pendant une telle escalade, vous dépensez 1,5 mètre de déplacement au lieu des 0,6 mètre habituels."
+      },
+      {
+        "index": "hooves",
+        "name": "Sabots",
+        "desc": "Vos sabots vous permettent d'effectuer des attaques à mains nues. Lorsque vous touchez avec eux, l'attaque inflige 1d6 + votre modificateur de Force de dégâts contondants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "natural-affinity",
+        "name": "Affinité naturelle",
+        "desc": "Votre lien féerique avec la nature vous confère une intuition du monde naturel et des animaux qui le peuplent. Vous maîtrisez donc l'une des compétences suivantes, à votre choix : Dressage, Médecine, Nature ou Survie."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 9
+  },
+  {
+    "index": "changeling",
+    "name": "Changelin",
+    "type": "Fée",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Moyenne (environ 1,2 à 2,1 m) ou Petite (environ 0,6 à 1,2 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          },
+          {
+            "option_type": "size",
+            "size": "Petite"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "changeling-instincts",
+        "name": "Instincts changeformes",
+        "desc": "Grâce à votre lien avec le royaume féerique, vous maîtrisez deux des compétences suivantes, à votre choix : Tromperie, Perspicacité, Intimidation, Représentation ou Persuasion."
+      },
+      {
+        "index": "shape-shifter",
+        "name": "Métamorphe",
+        "desc": "Par une action, vous pouvez changer magiquement d'apparence et de voix. Vous choisissez les détails de ces changements, notamment votre coloration, la longueur de vos cheveux et votre sexe. Vous pouvez aussi modifier votre taille et votre poids et passer d'une taille Moyenne à Petite, ou inversement. Vous pouvez prendre l'apparence d'un membre d'une autre espèce jouable, sans modifier vos statistiques de jeu. Vous ne pouvez pas reproduire l'apparence d'une personne que vous n'avez jamais vue et devez adopter une forme ayant la même disposition générale des membres que la vôtre. Ce trait ne modifie ni vos vêtements ni votre équipement. Tant que vous avez changé de forme grâce à ce trait, vous avez l'avantage aux tests de Charisme. Vous gardez cette forme jusqu'à ce que vous utilisiez une action pour reprendre votre véritable apparence."
+      }
+    ],
+    "source": "Eberron: Forge of the Artificer",
+    "source_page": 34
+  },
+  {
+    "index": "deep-gnome",
+    "name": "Gnome des profondeurs",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "gnome-creature-type",
+        "name": "Nature gnome",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un gnome pour tout prérequis ou effet nécessitant d'être un gnome."
+      },
+      {
+        "index": "darkvision-36m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 36 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "gift-of-the-svirfneblin",
+        "name": "Don du svirfneblin",
+        "desc": "À partir du niveau 3, vous pouvez lancer le sort déguisement avec ce trait. À partir du niveau 5, vous pouvez aussi lancer le sort non-détection avec ce trait, sans composante matérielle. Une fois que vous avez lancé l'un de ces sorts avec ce trait, vous ne pouvez plus lancer ce même sort de cette manière avant d'avoir terminé un repos long. Vous pouvez également lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts."
+      },
+      {
+        "index": "gnomish-magic-resistance",
+        "name": "Résistance gnome à la magie",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre les sorts."
+      },
+      {
+        "index": "svirfneblin-camouflage",
+        "name": "Camouflage svirfneblin",
+        "desc": "Lorsque vous effectuez un test de Dextérité (Discrétion), vous pouvez le faire avec l'avantage. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 11
+  },
+  {
+    "index": "dhampir",
+    "name": "Dhampir",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Moyenne (environ 1,2 à 2,1 m) ou Petite (environ 0,6 à 1,2 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          },
+          {
+            "option_type": "size",
+            "size": "Petite"
+          }
+        ]
+      }
+    },
+    "speed": 10.5,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "spider-climb",
+        "name": "Escalade d'araignée",
+        "desc": "Vous avez une vitesse d'escalade égale à votre vitesse de déplacement. À partir du niveau 3, vous pouvez vous déplacer sur les surfaces verticales et au plafond, tout en gardant les mains libres."
+      },
+      {
+        "index": "trace-of-undeath",
+        "name": "Trace de non-mort",
+        "desc": "Vous avez la résistance aux dégâts nécrotiques."
+      },
+      {
+        "index": "vampiric-bite",
+        "name": "Morsure vampirique",
+        "desc": "Lorsque vous effectuez une attaque à mains nues et infligez des dégâts, vous pouvez choisir de mordre avec vos crocs. Vous infligez alors 1d4 + votre modificateur de Constitution de dégâts perforants, au lieu des dégâts normaux de l'attaque à mains nues. De plus, lorsque ces dégâts sont infligés à une créature qui n'est ni artificielle ni morte-vivante, vous pouvez vous renforcer de l'une des façons suivantes : Drain : vous récupérez un nombre de points de vie égal aux dégâts perforants infligés. Renforcement : vous obtenez un bonus égal aux dégâts perforants infligés au prochain test de caractéristique ou jet d'attaque que vous effectuez dans la minute qui suit. Vous pouvez vous renforcer avec ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "source": "RHW",
+    "source_page": 28,
+    "additional_source": "ABH, page 7"
+  },
+  {
+    "index": "dragonborn",
+    "name": "Drakéide",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "draconic-ancestry",
+        "name": "Ascendance draconique",
+        "desc": "Votre lignée descend d'un dragon. Choisissez un type de dragon dans le tableau des ancêtres draconiques. Ce choix détermine votre apparence ainsi que le type de dégâts de vos traits Souffle draconique et Résistance aux dégâts.",
+        "options": [
+          {
+            "dragon": "Noir",
+            "damage_type": "Acide"
+          },
+          {
+            "dragon": "Bleu",
+            "damage_type": "Foudre"
+          },
+          {
+            "dragon": "Laiton",
+            "damage_type": "Feu"
+          },
+          {
+            "dragon": "Bronze",
+            "damage_type": "Foudre"
+          },
+          {
+            "dragon": "Cuivre",
+            "damage_type": "Acide"
+          },
+          {
+            "dragon": "Or",
+            "damage_type": "Feu"
+          },
+          {
+            "dragon": "Vert",
+            "damage_type": "Poison"
+          },
+          {
+            "dragon": "Rouge",
+            "damage_type": "Feu"
+          },
+          {
+            "dragon": "Argent",
+            "damage_type": "Froid"
+          },
+          {
+            "dragon": "Blanc",
+            "damage_type": "Froid"
+          }
+        ]
+      },
+      {
+        "index": "breath-weapon",
+        "name": "Souffle draconique",
+        "desc": "Lorsque vous effectuez l'action Attaque pendant votre tour, vous pouvez remplacer l'une de vos attaques par une exhalation d'énergie magique, sous la forme d'un cône de 4,5 mètres ou d'une ligne de 9 mètres sur 1,5 mètre de large (choisissez la forme à chaque utilisation). Chaque créature dans la zone doit réussir un jet de sauvegarde de Dextérité (DD 8 + votre modificateur de Constitution + votre bonus de maîtrise). En cas d'échec, elle subit 1d10 dégâts du type déterminé par votre trait Ascendance draconique ; en cas de réussite, elle subit la moitié de ces dégâts. Les dégâts augmentent de 1d10 aux niveaux 5 (2d10), 11 (3d10) et 17 (4d10). Vous pouvez utiliser ce souffle un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "damage-resistance",
+        "name": "Résistance aux dégâts",
+        "desc": "Vous avez la résistance au type de dégâts déterminé par votre trait Ascendance draconique."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "draconic-flight",
+        "name": "Vol draconique",
+        "desc": "À partir du niveau 5, vous pouvez canaliser la magie draconique pour vous envoler temporairement. Par une action bonus, vous faites apparaître dans votre dos des ailes spectrales qui durent 10 minutes, jusqu'à ce que vous les rétractiez (sans action) ou jusqu'à ce que vous subissiez l'état neutralisé. Pendant cette durée, vous avez une vitesse de vol égale à votre vitesse de déplacement. Vos ailes semblent faites de la même énergie que votre Souffle draconique. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 187
+  },
+  {
+    "index": "dwarf",
+    "name": "Nain",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-36m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 36 mètres."
+      },
+      {
+        "index": "dwarven-resilience",
+        "name": "Résilience naine",
+        "desc": "Vous avez la résistance aux dégâts de poison. Vous avez également l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état empoisonné."
+      },
+      {
+        "index": "dwarven-toughness",
+        "name": "Robustesse naine",
+        "desc": "Votre maximum de points de vie augmente de 1, puis augmente de nouveau de 1 chaque fois que vous gagnez un niveau."
+      },
+      {
+        "index": "stonecunning",
+        "name": "Connaissance de la pierre",
+        "desc": "Par une action bonus, vous obtenez le sens des vibrations sur une portée de 18 mètres pendant 10 minutes. Pour l'utiliser, vous devez vous trouver sur une surface de pierre ou en toucher une, qu'elle soit naturelle ou ouvragée. Vous pouvez utiliser cette action bonus un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 188
+  },
+  {
+    "index": "eladrin",
+    "name": "Eladrin",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "desc": "Choisissez la saison de votre eladrin : automne, hiver, printemps ou été. Vous pouvez changer de saison lorsque vous terminez un repos long.",
+    "traits": [
+      {
+        "index": "elf-creature-type",
+        "name": "Nature elfique",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un elfe pour tout prérequis ou effet nécessitant d'être un elfe."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé qui vous affecte."
+      },
+      {
+        "index": "fey-step",
+        "name": "Pas féerique",
+        "desc": "Par une action bonus, vous pouvez vous téléporter magiquement sur une distance maximale de 9 mètres vers un espace inoccupé que vous voyez. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long. À partir du niveau 3, votre Pas féerique produit aussi un effet lié à votre saison. Si l'effet exige un jet de sauvegarde, son DD est de 8 + votre bonus de maîtrise + votre modificateur d'Intelligence, de Sagesse ou de Charisme (choisissez cette caractéristique lorsque vous choisissez cette espèce).",
+        "options": [
+          {
+            "index": "autumn",
+            "name": "Automne",
+            "desc": "Immédiatement après votre Pas féerique, jusqu'à deux créatures de votre choix que vous voyez dans un rayon de 3 mètres doivent réussir un jet de sauvegarde de Sagesse, sans quoi elles sont charmées par vous pendant 1 minute, ou jusqu'à ce que vous ou vos alliés leur infligiez des dégâts."
+          },
+          {
+            "index": "winter",
+            "name": "Hiver",
+            "desc": "Lorsque vous utilisez votre Pas féerique, une créature de votre choix que vous voyez dans un rayon de 1,5 mètre avant votre téléportation doit réussir un jet de sauvegarde de Sagesse, sans quoi elle est effrayée par vous jusqu'à la fin de votre prochain tour."
+          },
+          {
+            "index": "spring",
+            "name": "Printemps",
+            "desc": "Lorsque vous utilisez votre Pas féerique, vous pouvez toucher une créature consentante située dans un rayon de 1,5 mètre. Cette créature se téléporte à votre place et apparaît dans un espace inoccupé de votre choix que vous voyez dans un rayon de 9 mètres."
+          },
+          {
+            "index": "summer",
+            "name": "Été",
+            "desc": "Immédiatement après votre Pas féerique, chaque créature de votre choix que vous voyez dans un rayon de 1,5 mètre subit des dégâts de feu égaux à votre bonus de maîtrise."
+          }
+        ]
+      },
+      {
+        "index": "keen-senses",
+        "name": "Sens aiguisés",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, à votre choix : Perspicacité, Perception ou Survie."
+      },
+      {
+        "index": "trance",
+        "name": "Transe",
+        "desc": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous consacrez ce temps à une méditation semblable à une transe, durant laquelle vous restez conscient. À la fin de cette transe, vous pouvez changer de saison et gagner la maîtrise de deux armes ou outils de votre choix figurant dans le Manuel des joueurs, que vous ne maîtrisez pas déjà. Vous acquérez ces maîtrises en puisant dans la mémoire elfique commune et les conservez jusqu'à la fin de votre prochain repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 13
+  },
+  {
+    "index": "elf",
+    "name": "Elfe",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "elven-lineage",
+        "name": "Lignée elfique",
+        "desc": "Vous faites partie d'une lignée qui vous confère des capacités surnaturelles. Choisissez une lignée elfique et obtenez son avantage de niveau 1. Aux niveaux 3 et 5, vous apprenez un sort de niveau supérieur indiqué pour cette lignée. Vous avez toujours ce sort préparé, pouvez le lancer une fois sans emplacement de sort et récupérez cette possibilité après un repos long. Vous pouvez aussi le lancer en dépensant un emplacement de sort de niveau approprié. Lorsque vous choisissez la lignée, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts.",
+        "options": [
+          {
+            "index": "drow",
+            "name": "Drow",
+            "level_1": "La portée de votre vision dans le noir passe à 36 mètres. Vous connaissez également le tour de magie lumières dansantes.",
+            "level_3": "Feu féerique",
+            "level_5": "Ténèbres"
+          },
+          {
+            "index": "high-elf",
+            "name": "Haut-elfe",
+            "level_1": "Vous connaissez le tour de magie prestidigitation. Chaque fois que vous terminez un repos long, vous pouvez le remplacer par un autre tour de magie de la liste de sorts de magicien.",
+            "level_3": "Détection de la magie",
+            "level_5": "Pas brumeux"
+          },
+          {
+            "index": "wood-elf",
+            "name": "Elfe des bois",
+            "level_1": "Votre vitesse de déplacement passe à 10,5 mètres. Vous connaissez également le tour de magie druidisme.",
+            "level_3": "Longue foulée",
+            "level_5": "Passage sans trace"
+          }
+        ]
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé."
+      },
+      {
+        "index": "keen-senses",
+        "name": "Sens aiguisés",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, à votre choix : Perspicacité, Perception ou Survie."
+      },
+      {
+        "index": "trance",
+        "name": "Transe",
+        "desc": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous consacrez ce temps à une méditation semblable à une transe, durant laquelle vous restez conscient."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 189
+  },
+  {
+    "index": "fairy",
+    "name": "Fadette",
+    "type": "Fée",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "fairy-creature-type",
+        "name": "Type de créature",
+        "desc": "Vous êtes une Fée."
+      },
+      {
+        "index": "fairy-magic",
+        "name": "Magie féerique",
+        "desc": "Vous connaissez le tour de magie druidisme. À partir du niveau 3, vous pouvez lancer le sort feu féerique avec ce trait. À partir du niveau 5, vous pouvez également lancer le sort agrandissement/réduction avec ce trait. Une fois que vous avez lancé feu féerique ou agrandissement/réduction avec ce trait, vous ne pouvez plus relancer ce sort de cette manière avant d'avoir terminé un repos long. Vous pouvez aussi lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts."
+      },
+      {
+        "index": "flight",
+        "name": "Vol",
+        "desc": "Grâce à vos ailes, vous avez une vitesse de vol égale à votre vitesse de déplacement au sol. Vous ne pouvez pas utiliser cette vitesse de vol si vous portez une armure intermédiaire ou lourde."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 14
+  },
+  {
+    "index": "firbolg",
+    "name": "Firbolg",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "firbolg-magic",
+        "name": "Magie firbolg",
+        "desc": "Vous pouvez lancer les sorts détection de la magie et déguisement avec ce trait. Lorsque vous lancez déguisement de cette manière, vous pouvez paraître jusqu'à 0,9 mètre plus petit ou plus grand. Après avoir lancé l'un de ces sorts avec ce trait, vous ne pouvez plus relancer ce même sort de cette manière avant d'avoir terminé un repos long. Vous pouvez aussi lancer ces sorts en dépensant des emplacements de sort. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts."
+      },
+      {
+        "index": "hidden-step",
+        "name": "Pas caché",
+        "desc": "Par une action bonus, vous pouvez devenir invisible par magie jusqu'au début de votre prochain tour, ou jusqu'à ce que vous attaquiez, effectuiez un jet de dégâts ou obligiez une créature à effectuer un jet de sauvegarde. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "powerful-build",
+        "name": "Carrure puissante",
+        "desc": "Vous êtes considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge ainsi que le poids que vous pouvez pousser, traîner ou soulever."
+      },
+      {
+        "index": "speech-of-beast-and-leaf",
+        "name": "Parole des bêtes et des feuilles",
+        "desc": "Vous pouvez communiquer de manière limitée avec les Bêtes, les Plantes et la végétation. Ils comprennent le sens de vos paroles, mais vous ne pouvez pas les comprendre spécialement en retour. Vous avez l'avantage à tous les tests de Charisme que vous effectuez pour les influencer."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 15
+  },
+  {
+    "index": "genasi",
+    "name": "Génasi",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "subspecies": [
+      {
+        "index": "genasi-air",
+        "name": "Génasi de l'air"
+      },
+      {
+        "index": "genasi-earth",
+        "name": "Génasi de la terre"
+      },
+      {
+        "index": "genasi-fire",
+        "name": "Génasi du feu"
+      },
+      {
+        "index": "genasi-water",
+        "name": "Génasi de l'eau"
+      }
+    ],
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 16
+  },
+  {
+    "index": "giff",
+    "name": "Giff",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "swim_speed": 9,
+    "traits": [
+      {
+        "index": "astral-spark",
+        "name": "Étincelle astrale",
+        "desc": "Votre lien psychique avec le Plan Astral vous permet d'accéder par magie à une étincelle de pouvoir divin que vous pouvez canaliser dans vos armes. Lorsque vous touchez une cible avec une arme courante ou de guerre, vous pouvez lui infliger des dégâts de force supplémentaires égaux à votre bonus de maîtrise. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise, au maximum une fois par tour, et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "firearms-mastery",
+        "name": "Maîtrise des armes à feu",
+        "desc": "Vous avez un lien mystique avec les armes à feu, hérité des dieux giff qui les affectionnaient. Vous maîtrisez toutes les armes à feu et ignorez la propriété Chargement de chacune d'elles. De plus, attaquer à longue portée avec une arme à feu ne vous impose pas de désavantage au jet d'attaque."
+      },
+      {
+        "index": "hippo-build",
+        "name": "Carrure d'hippopotame",
+        "desc": "Vous avez l'avantage aux tests de caractéristique basés sur la Force et aux jets de sauvegarde de Force. Vous êtes également considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge ainsi que le poids que vous pouvez pousser, traîner ou soulever."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Astral Adventurer's Guide",
+    "source_page": 12
+  },
+  {
+    "index": "githyanki",
+    "name": "Githyanki",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "astral-knowledge",
+        "name": "Savoir astral",
+        "desc": "Vous pouvez accéder par magie à un réservoir d'expériences d'entités liées au Plan Astral. Chaque fois que vous terminez un repos long, vous gagnez la maîtrise d'une compétence de votre choix et d'une arme ou d'un outil de votre choix figurant dans le Manuel des joueurs, tandis que votre conscience se projette brièvement dans le Plan Astral. Vous conservez ces maîtrises jusqu'à la fin de votre prochain repos long."
+      },
+      {
+        "index": "githyanki-psionics",
+        "name": "Psionisme githyanki",
+        "desc": "Vous connaissez le tour de magie main du mage, dont la main est invisible lorsque vous le lancez avec ce trait. À partir du niveau 3, vous pouvez lancer le sort saut avec ce trait. À partir du niveau 5, vous pouvez également lancer le sort pas brumeux avec ce trait. Après avoir lancé saut ou pas brumeux avec ce trait, vous ne pouvez plus relancer ce même sort de cette manière avant d'avoir terminé un repos long. Vous pouvez aussi lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Ces sorts ne nécessitent aucune composante lorsque vous les lancez avec ce trait. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation."
+      },
+      {
+        "index": "psychic-resilience",
+        "name": "Résilience psychique",
+        "desc": "Vous avez la résistance aux dégâts psychiques."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 18
+  },
+  {
+    "index": "githzerai",
+    "name": "Githzerai",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "githzerai-psionics",
+        "name": "Psionisme githzerai",
+        "desc": "Vous connaissez le tour de magie main du mage, dont la main est invisible lorsque vous le lancez avec ce trait. À partir du niveau 3, vous pouvez lancer le sort bouclier avec ce trait. À partir du niveau 5, vous pouvez également lancer le sort détection des pensées avec ce trait. Après avoir lancé bouclier ou détection des pensées avec ce trait, vous ne pouvez plus relancer ce même sort de cette manière avant d'avoir terminé un repos long. Vous pouvez aussi lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Ces sorts ne nécessitent aucune composante lorsque vous les lancez avec ce trait. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation."
+      },
+      {
+        "index": "mental-discipline",
+        "name": "Discipline mentale",
+        "desc": "Vos défenses psychiques innées vous confèrent l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin aux états charmé et effrayé."
+      },
+      {
+        "index": "psychic-resilience",
+        "name": "Résilience psychique",
+        "desc": "Vous avez la résistance aux dégâts psychiques."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 19
+  },
+  {
+    "index": "gnome",
+    "name": "Gnome",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "gnomish-cunning",
+        "name": "Ruse gnome",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme."
+      },
+      {
+        "index": "gnomish-lineage",
+        "name": "Lignée gnome",
+        "desc": "Choisissez l'une des lignées suivantes. Lorsque vous choisissez cette lignée, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour les sorts que vous lancez avec ce trait.",
+        "options": [
+          {
+            "index": "forest-gnome",
+            "name": "Gnome des forêts",
+            "desc": "Vous connaissez le tour de magie illusion mineure. Vous avez également toujours le sort communication avec les animaux préparé. Vous pouvez le lancer sans emplacement de sort un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long. Vous pouvez aussi le lancer en dépensant un emplacement de sort."
+          },
+          {
+            "index": "rock-gnome",
+            "name": "Gnome des roches",
+            "desc": "Vous connaissez les tours de magie réparation et prestidigitation. De plus, vous pouvez consacrer 10 minutes à lancer prestidigitation pour créer un petit mécanisme d'horlogerie (CA 5, 1 point de vie), comme un jouet, un allume-feu ou une boîte à musique. Au moment de sa création, choisissez un effet de prestidigitation que le mécanisme produira lorsqu'une créature le touche par une action bonus. Si l'effet comporte des options, choisissez-en une lors de la création. Vous pouvez avoir jusqu'à trois mécanismes à la fois. Chacun se désagrège 8 heures après sa création ou lorsque vous le démontez au toucher par une action Utiliser."
+          }
+        ]
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 191
+  },
+  {
+    "index": "goblin",
+    "name": "Gobelin",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "goblinoid-creature-type",
+        "name": "Nature gobelinoïde",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un gobelinoïde pour tout prérequis ou effet nécessitant d'être un gobelinoïde."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé qui vous affecte."
+      },
+      {
+        "index": "fury-of-the-small",
+        "name": "Fureur du petit",
+        "desc": "Lorsque vous infligez des dégâts à une créature avec une attaque ou un sort et que sa taille est supérieure à la vôtre, vous pouvez lui infliger des dégâts supplémentaires égaux à votre bonus de maîtrise. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise, au maximum une fois par tour. Vous récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "nimble-escape",
+        "name": "Fuite agile",
+        "desc": "À chacun de vos tours, vous pouvez effectuer l'action Se désengager ou Se cacher par une action bonus."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 20
+  },
+  {
+    "index": "goliath",
+    "name": "Goliath",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 10.5,
+    "traits": [
+      {
+        "index": "giant-ancestry",
+        "name": "Ascendance des géants",
+        "desc": "Vous descendez des géants. Choisissez l'un des avantages surnaturels suivants, que vous pouvez utiliser un nombre de fois égal à votre bonus de maîtrise. Vous récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long.",
+        "options": [
+          {
+            "index": "clouds-jaunt",
+            "name": "Foulée des nuées (géant des nuages)",
+            "desc": "Par une action bonus, vous vous téléportez magiquement sur une distance maximale de 9 mètres vers un espace inoccupé que vous voyez."
+          },
+          {
+            "index": "fires-burn",
+            "name": "Brûlure du feu (géant du feu)",
+            "desc": "Lorsque vous touchez une cible avec un jet d'attaque et lui infligez des dégâts, vous pouvez aussi lui infliger 1d10 dégâts de feu."
+          },
+          {
+            "index": "frosts-chill",
+            "name": "Froid mordant (géant du givre)",
+            "desc": "Lorsque vous touchez une cible avec un jet d'attaque et lui infligez des dégâts, vous pouvez aussi lui infliger 1d6 dégâts de froid et réduire sa vitesse de 3 mètres jusqu'au début de votre prochain tour."
+          },
+          {
+            "index": "hills-tumble",
+            "name": "Chute des collines (géant des collines)",
+            "desc": "Lorsque vous touchez une créature de taille Grande ou inférieure avec un jet d'attaque et lui infligez des dégâts, vous pouvez lui imposer l'état À terre."
+          },
+          {
+            "index": "stones-endurance",
+            "name": "Endurance de la pierre (géant de pierre)",
+            "desc": "Lorsque vous subissez des dégâts, vous pouvez utiliser votre réaction pour lancer 1d12. Ajoutez votre modificateur de Constitution au résultat et réduisez les dégâts subis du total obtenu."
+          },
+          {
+            "index": "storms-thunder",
+            "name": "Tonnerre de l'orage (géant des tempêtes)",
+            "desc": "Lorsque vous subissez des dégâts infligés par une créature située dans un rayon de 18 mètres, vous pouvez utiliser votre réaction pour lui infliger 1d8 dégâts de tonnerre."
+          }
+        ]
+      },
+      {
+        "index": "large-form",
+        "name": "Grande stature",
+        "desc": "À partir du niveau 5, vous pouvez passer à la taille Grande par une action bonus si l'espace est assez grand. La transformation dure 10 minutes ou jusqu'à ce que vous y mettiez fin (sans action). Pendant cette durée, vous avez l'avantage aux tests de Force et votre vitesse augmente de 3 mètres. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+      },
+      {
+        "index": "powerful-build",
+        "name": "Carrure puissante",
+        "desc": "Vous avez l'avantage aux tests de caractéristique que vous effectuez pour mettre fin à l'état agrippé. Vous êtes également considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 192
+  },
+  {
+    "index": "hadozee",
+    "name": "Hadozee",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "climb_speed": 9,
+    "traits": [
+      {
+        "index": "dexterous-feet",
+        "name": "Pieds agiles",
+        "desc": "Par une action bonus, vous pouvez utiliser vos pieds pour manipuler un objet, ouvrir ou fermer une porte ou un contenant, ou prendre ou déposer un objet Très petit."
+      },
+      {
+        "index": "glide",
+        "name": "Planer",
+        "desc": "Lorsque vous tombez d'une hauteur d'au moins 3 mètres, vous pouvez utiliser votre réaction pour déployer vos membranes et planer horizontalement sur une distance égale à votre vitesse de déplacement. Vous ne subissez alors aucun dégât de cette chute et choisissez la direction de votre vol plané."
+      },
+      {
+        "index": "hadozee-dodge",
+        "name": "Esquive hadozee",
+        "desc": "La magie qui parcourt vos veines renforce vos défenses naturelles. Lorsque vous subissez des dégâts, vous pouvez utiliser votre réaction pour lancer 1d6, ajouter votre bonus de maîtrise et réduire les dégâts subis du total obtenu (minimum 0). Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "source": "Astral Adventurer's Guide",
+    "source_page": 13
+  },
+  {
+    "index": "half-elf",
+    "name": "Demi-elfe",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé."
+      },
+      {
+        "index": "skill-versatility",
+        "name": "Polyvalence",
+        "desc": "Vous maîtrisez deux compétences de votre choix."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun, l'elfique et une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "subspecies": [
+      {
+        "index": "half-elf-aquatic",
+        "name": "Demi-elfe (ascendance d'elfe aquatique)"
+      },
+      {
+        "index": "half-elf-drow",
+        "name": "Demi-elfe (ascendance drow)"
+      },
+      {
+        "index": "half-elf-moon-sun",
+        "name": "Demi-elfe (ascendance d'elfe lunaire ou solaire)"
+      },
+      {
+        "index": "half-elf-wood",
+        "name": "Demi-elfe (ascendance d'elfe des bois)"
+      }
+    ],
+    "source": "Player's Handbook (2014)",
+    "source_page": 40
+  },
+  {
+    "index": "half-orc",
+    "name": "Demi-orc",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans la pénombre à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une pénombre. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "menacing",
+        "name": "Menaçant",
+        "desc": "Vous gagné la maîtrise de la compétence Intimidation"
+      },
+      {
+        "index": "relentless-endurance",
+        "name": "Acharnement",
+        "desc": "Lorsque vous êtes réduit à 0 points de vie mais que vous n'êtes pas tué sur le coup, vous pouvez choisir d'être réduit à 1 point de vie. Vous ne pouvez pas réutiliser cette capacité tant que vous n'avez pas terminé un repos long."
+      },
+      {
+        "index": "savage-attacks",
+        "name": "Sauvagerie",
+        "desc": "Quand vous réussissez un coup critique avec une attaque de corps à corps, vous pouvez relancer l'un des dés de dégâts de l'arme et ajouter son résultat aux dégâts supplémentaires du coup critique."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun et l'orc.",
+    "subspecies": [
+      {
+        "index": "half-orc-mark-of-finding",
+        "name": "Demi-orc (Marque de la traque)"
+      }
+    ],
+    "source": "Player's Handbook (2014)",
+    "source_page": 40
+  },
+  {
+    "index": "halfling",
+    "name": "Halfelin",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "brave",
+        "name": "Brave",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état effrayé."
+      },
+      {
+        "index": "halfling-nimbleness",
+        "name": "Agilité halfeline",
+        "desc": "Vous pouvez vous déplacer dans l'espace de toute créature d'une taille supérieure à la vôtre, mais vous ne pouvez pas vous arrêter dans cet espace."
+      },
+      {
+        "index": "luck",
+        "name": "Chance",
+        "desc": "Lorsque vous obtenez un 1 sur le d20 d'un test d20, vous pouvez relancer le dé et devez utiliser le nouveau résultat."
+      },
+      {
+        "index": "naturally-stealthy",
+        "name": "Discrétion naturelle",
+        "desc": "Vous pouvez effectuer l'action Se cacher même si vous n'êtes obscurci que par une créature d'au moins une catégorie de taille supérieure à la vôtre."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 193
+  },
+  {
+    "index": "harengon",
+    "name": "Conil",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "hare-trigger",
+        "name": "Démarrage fulgurant",
+        "desc": "Vous pouvez ajouter votre bonus de maîtrise à vos jets d'initiative."
+      },
+      {
+        "index": "leporine-senses",
+        "name": "Sens de lièvre",
+        "desc": "Vous maîtrisez la compétence Perception."
+      },
+      {
+        "index": "lucky-footwork",
+        "name": "Foulée chanceuse",
+        "desc": "Lorsque vous échouez à un jet de sauvegarde de Dextérité, vous pouvez utiliser votre réaction pour lancer 1d4 et l'ajouter au jet, ce qui peut transformer l'échec en réussite. Vous ne pouvez pas utiliser cette réaction si vous êtes à terre ou si votre vitesse est de 0."
+      },
+      {
+        "index": "rabbit-hop",
+        "name": "Bond de lapin",
+        "desc": "Par une action bonus, vous pouvez effectuer un saut d'une distance égale à 1,5 mètre multiplié par votre bonus de maîtrise, sans provoquer d'attaques d'opportunité. Vous ne pouvez utiliser ce trait que si votre vitesse est supérieure à 0. Vous pouvez l'utiliser un nombre de fois égal à votre bonus de maîtrise et récupérez toutes ses utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 22
+  },
+  {
+    "index": "hexblood",
+    "name": "Fielsang",
+    "type": "Fée",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "eerie-token",
+        "name": "Gage inquiétant",
+        "desc": "Par une action bonus, vous pouvez créer un gage magique en prélevant sans douleur une mèche de cheveux, en vous détachant un ongle ou par un autre moyen. Tant que le gage existe, vous bénéficiez des avantages suivants. Message distant : par une action, vous pouvez envoyer un message télépathique de 25 mots ou moins à une créature qui tient ou porte le gage, à condition de vous trouver à moins de 16 kilomètres de celui-ci. Perception distante : si vous vous trouvez à moins de 16 kilomètres du gage, vous pouvez par une action étendre vos sens à travers lui pendant 1 minute, jusqu'à ce que vous subissiez l'état neutralisé ou jusqu'à ce que vous mettiez fin à cet effet (sans action). Vous voyez et entendez depuis l'emplacement du gage. À la fin de cet effet, le gage est détruit sans danger. S'il n'est pas détruit plus tôt, le gage dure jusqu'à la fin d'un repos long. Après avoir créé un gage avec ce trait, vous ne pouvez plus le faire avant d'avoir terminé un repos long.",
+        "options": [
+          {
+            "index": "distant-message",
+            "name": "Message distant",
+            "desc": "Par une action, vous envoyez un message télépathique de 25 mots ou moins à la créature qui porte le gage, si elle se trouve à moins de 16 kilomètres."
+          },
+          {
+            "index": "remote-viewing",
+            "name": "Perception distante",
+            "desc": "Si vous vous trouvez à moins de 16 kilomètres du gage, vous pouvez par une action voir et entendre depuis son emplacement pendant 1 minute, jusqu'à ce que vous soyez neutralisé ou que vous mettiez fin à l'effet. Le gage est détruit sans danger lorsque l'effet prend fin."
+          },
+          {
+            "index": "hex-magic",
+            "name": "Magie de maléfice",
+            "desc": "Vous avez toujours les sorts déguisement et maléfice préparés. Vous pouvez lancer chacun d'eux une fois sans emplacement de sort et récupérez cette possibilité après un repos long. Vous pouvez également lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Lorsque vous choisissez cette espèce, choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation."
+          }
+        ]
+      }
+    ],
+    "source": "Van Richten's Guide to Ravenloft",
+    "source_page": 29
+  },
+  {
+    "index": "human",
+    "name": "Humain",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "resourceful",
+        "name": "Ingénieux",
+        "desc": "Vous gagnez l'Inspiration héroïque chaque fois que vous terminez un repos long."
+      },
+      {
+        "index": "skillful",
+        "name": "Talentueux",
+        "desc": "Vous maîtrisez une compétence de votre choix."
+      },
+      {
+        "index": "versatile",
+        "name": "Polyvalent",
+        "desc": "Vous obtenez un don d'origine de votre choix."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 194
+  },
+  {
+    "index": "hobgoblin",
+    "name": "Hobgobelin",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "goblinoid-creature-type",
+        "name": "Nature gobelinoïde",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un gobelinoïde pour tout prérequis ou effet qui l'exige."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé sur vous."
+      },
+      {
+        "index": "fey-gift",
+        "name": "Don féerique",
+        "desc": "Vous pouvez utiliser ce trait pour effectuer l'action Aider par une action bonus, un nombre de fois égal à votre bonus de maîtrise. Vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long. À partir du niveau 3, choisissez une option chaque fois que vous effectuez l'action Aider avec ce trait.",
+        "options": [
+          {
+            "index": "hospitality",
+            "name": "Hospitalité",
+            "desc": "Vous et la créature que vous aidez gagnez chacun un nombre de points de vie temporaires égal à 1d6 + votre bonus de maîtrise."
+          },
+          {
+            "index": "passage",
+            "name": "Passage",
+            "desc": "Vous et la créature que vous aidez augmentez chacun votre vitesse de déplacement au sol de 3 mètres jusqu'au début de votre prochain tour."
+          },
+          {
+            "index": "spite",
+            "name": "Dépit",
+            "desc": "Jusqu'au début de votre prochain tour, la première fois que la créature que vous aidez touche une cible avec un jet d'attaque, cette cible subit un désavantage au prochain jet d'attaque qu'elle effectue dans la minute qui suit."
+          }
+        ]
+      },
+      {
+        "index": "fortune-from-the-many",
+        "name": "Fortune du grand nombre",
+        "desc": "Lorsque vous ratez un jet d'attaque ou échouez à un test de caractéristique ou à un jet de sauvegarde, vous pouvez puiser dans vos liens de réciprocité pour obtenir un bonus au jet égal au nombre d'alliés que vous voyez dans un rayon de 9 mètres, jusqu'à un maximum de +3. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 23
+  },
+  {
+    "index": "kalashtar",
+    "name": "Kalashtar",
+    "type": "Aberration",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "dual-mind",
+        "name": "Esprit double",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde de Sagesse et de Charisme."
+      },
+      {
+        "index": "mental-discipline",
+        "name": "Discipline mentale",
+        "desc": "Vous avez la résistance aux dégâts psychiques."
+      },
+      {
+        "index": "mind-link",
+        "name": "Lien mental",
+        "desc": "Vous possédez la télépathie sur une portée en mètres égale à 3 fois votre niveau. Lorsque vous utilisez ce trait pour parler télépathiquement à une créature, vous pouvez effectuer l'action Magie pour permettre à cette créature de vous parler télépathiquement pendant 1 heure, ou jusqu'à ce que vous mettiez fin à cet effet en effectuant une autre action Magie."
+      },
+      {
+        "index": "severed-from-dreams",
+        "name": "Séparé des rêves",
+        "desc": "Vous ne pouvez pas être la cible du sort rêve. De plus, lorsque vous terminez un repos long, vous gagnez la maîtrise d'une compétence de votre choix. Vous conservez cette maîtrise jusqu'à ce que vous terminiez un autre repos long."
+      }
+    ],
+    "source": "Eberron: Forge of the Artificer",
+    "source_page": 35
+  },
+  {
+    "index": "kender",
+    "name": "Kender",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "fearless",
+        "name": "Intrépide",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état effrayé sur vous. Lorsque vous échouez à un jet de sauvegarde pour éviter ou mettre fin à cet état, vous pouvez choisir de réussir à la place. Une fois que vous avez réussi un jet de sauvegarde de cette manière, vous ne pouvez plus le faire avant d'avoir terminé un repos long."
+      },
+      {
+        "index": "kender-curiosity",
+        "name": "Curiosité kender",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, au choix : Intuition, Investigation, Escamotage, Discrétion ou Survie."
+      },
+      {
+        "index": "taunt",
+        "name": "Provocation",
+        "desc": "Par une action bonus, vous pouvez déstabiliser une créature que vous pouvez entendre et qui peut vous comprendre, située à 18 mètres ou moins de vous. La cible doit réussir un jet de sauvegarde de Sagesse, sans quoi elle subit un désavantage aux jets d'attaque contre les cibles autres que vous jusqu'au début de votre prochain tour. Le DD est égal à 8 + votre bonus de maîtrise + votre modificateur d'Intelligence, de Sagesse ou de Charisme (à choisir lorsque vous choisissez cette espèce). Vous pouvez utiliser cette action bonus un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Dragonlance: Shadow of the Dragon Queen",
+    "source_page": 27
+  },
+  {
+    "index": "kenku",
+    "name": "Kenku",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "expert-duplication",
+        "name": "Reproduction experte",
+        "desc": "Lorsque vous copiez un écrit ou un ouvrage artisanal réalisé par vous-même ou par quelqu'un d'autre, vous avez l'avantage aux tests de caractéristique effectués pour en produire une copie exacte."
+      },
+      {
+        "index": "kenku-recall",
+        "name": "Mémoire kenku",
+        "desc": "Grâce à votre mémoire surnaturellement précise, vous maîtrisez deux compétences de votre choix. De plus, lorsque vous effectuez un test de caractéristique avec une compétence que vous maîtrisez, vous pouvez vous donner l'avantage au test avant de lancer le d20. Vous pouvez vous donner l'avantage de cette manière un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "mimicry",
+        "name": "Imitation",
+        "desc": "Vous pouvez imiter avec exactitude les sons que vous avez entendus, y compris les voix. Une créature qui entend vos sons ne peut reconnaître qu'il s'agit d'imitations qu'en réussissant un test de Sagesse (Intuition) dont le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Charisme."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 24
+  },
+  {
+    "index": "khoravar",
+    "name": "Khoravar",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 1,8 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé."
+      },
+      {
+        "index": "fey-gift",
+        "name": "Don féerique",
+        "desc": "Vous connaissez le tour de magie amis. Chaque fois que vous terminez un repos long, vous pouvez le remplacer par un autre tour de magie de la liste de sorts de Clerc, Druide ou Magicien. Choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation de ce sort lorsque vous choisissez cette espèce."
+      },
+      {
+        "index": "lethargy-resilience",
+        "name": "Résilience à la léthargie",
+        "desc": "Lorsque vous échouez à un jet de sauvegarde pour éviter ou mettre fin à l'état inconscient, vous pouvez choisir de réussir à la place. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé 1d4 repos longs."
+      },
+      {
+        "index": "skill-versatility",
+        "name": "Polyvalence",
+        "desc": "Vous maîtrisez une compétence ou un outil de votre choix. Chaque fois que vous terminez un repos long, vous pouvez remplacer cette maîtrise par la maîtrise d'une autre compétence ou d'un autre outil."
+      }
+    ],
+    "source": "Eberron: Forge of the Artificer",
+    "source_page": 36
+  },
+  {
+    "index": "kobold",
+    "name": "Kobold",
+    "type": "Humanoïde",
+    "size": "Petite",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "draconic-cry",
+        "name": "Cri draconique",
+        "desc": "Par une action bonus, vous poussez un cri à l'intention de vos ennemis situés dans un rayon de 3 mètres. Jusqu'au début de votre prochain tour, vous et vos alliés avez l'avantage aux jets d'attaque contre chacun de ces ennemis qui peut vous entendre. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "kobold-legacy",
+        "name": "Héritage kobold",
+        "desc": "Les liens des kobolds avec les dragons se manifestent de manière imprévisible. Choisissez l'une des options d'héritage suivantes.",
+        "options": [
+          {
+            "index": "craftiness",
+            "name": "Astuce",
+            "desc": "Vous maîtrisez l'une des compétences suivantes, au choix : Arcanes, Investigation, Médecine, Escamotage ou Survie."
+          },
+          {
+            "index": "defiance",
+            "name": "Défiance",
+            "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état effrayé sur vous."
+          },
+          {
+            "index": "draconic-sorcery",
+            "name": "Sorcellerie draconique",
+            "desc": "Vous connaissez un tour de magie de votre choix de la liste de sorts d'ensorceleur. Choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation de ce sort."
+          }
+        ]
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 25
+  },
+  {
+    "index": "leonin",
+    "name": "Léonin",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 10.5,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "claws",
+        "name": "Griffes",
+        "desc": "Vos griffes sont des armes naturelles que vous pouvez utiliser pour effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d4 + votre modificateur de Force de dégâts tranchants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "hunters-instincts",
+        "name": "Instincts du chasseur",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, au choix : Athlétisme, Intimidation, Perception ou Survie."
+      },
+      {
+        "index": "daunting-roar",
+        "name": "Rugissement intimidant",
+        "desc": "Par une action bonus, vous poussez un rugissement particulièrement menaçant. Les créatures de votre choix situées dans un rayon de 3 mètres et qui peuvent vous entendre doivent réussir un jet de sauvegarde de Sagesse, sans quoi elles sont effrayées par vous jusqu'à la fin de votre prochain tour. Le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Constitution. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun et le léonin.",
+    "source": "Mythic Odysseys of Theros",
+    "source_page": 20
+  },
+  {
+    "index": "lizardfolk",
+    "name": "Saurial",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "swim_speed": 9,
+    "traits": [
+      {
+        "index": "bite",
+        "name": "Morsure",
+        "desc": "Vous possédez une gueule garnie de crocs que vous pouvez utiliser pour effectuer des attaques à mains nues. Lorsque vous touchez avec elle, l'attaque inflige 1d6 + votre modificateur de Force de dégâts tranchants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "hold-breath",
+        "name": "Retenir sa respiration",
+        "desc": "Vous pouvez retenir votre respiration pendant un maximum de 15 minutes à la fois."
+      },
+      {
+        "index": "hungry-jaws",
+        "name": "Mâchoires voraces",
+        "desc": "Vous pouvez vous lancer dans une frénésie alimentaire. Par une action bonus, vous effectuez une attaque spéciale avec votre morsure. Si l'attaque touche, elle inflige ses dégâts normaux et vous gagnez un nombre de points de vie temporaires égal à votre bonus de maîtrise. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "natural-armor",
+        "name": "Armure naturelle",
+        "desc": "Votre peau écailleuse est robuste. Lorsque vous ne portez pas d'armure, votre CA de base est égale à 13 + votre modificateur de Dextérité. Vous pouvez utiliser votre armure naturelle pour déterminer votre CA si l'armure que vous portez vous donne une CA inférieure. Vous bénéficiez normalement des avantages d'un bouclier lorsque vous utilisez votre armure naturelle."
+      },
+      {
+        "index": "natures-intuition",
+        "name": "Intuition naturelle",
+        "desc": "Grâce à votre lien mystique avec la nature, vous maîtrisez deux des compétences suivantes, au choix : Dressage, Médecine, Nature, Perception, Discrétion ou Survie."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 26
+  },
+  {
+    "index": "loxodon",
+    "name": "Loxodon",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "powerful-build",
+        "name": "Carrure puissante",
+        "desc": "Vous êtes considéré comme une catégorie de taille supérieure pour déterminer votre capacité de charge ainsi que le poids que vous pouvez pousser, tirer ou soulever."
+      },
+      {
+        "index": "loxodon-serenity",
+        "name": "Sérénité loxodon",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde contre les états charmé et effrayé."
+      },
+      {
+        "index": "natural-armor",
+        "name": "Armure naturelle",
+        "desc": "Votre peau est épaisse et coriace. Lorsque vous ne portez pas d'armure, votre CA est égale à 12 + votre modificateur de Constitution. Vous pouvez utiliser votre armure naturelle pour déterminer votre CA si l'armure que vous portez vous donne une CA inférieure. Vous bénéficiez normalement des avantages d'un bouclier lorsque vous utilisez votre armure naturelle."
+      },
+      {
+        "index": "trunk",
+        "name": "Trompe",
+        "desc": "Vous pouvez saisir des objets avec votre trompe et l'utiliser comme un tuba. Elle a une portée de 1,5 mètre et peut soulever un poids en livres égal à cinq fois votre score de Force. Vous pouvez l'utiliser pour accomplir des tâches simples : soulever, lâcher, tenir, pousser ou tirer un objet ou une créature ; ouvrir ou fermer une porte ou un contenant ; agripper quelqu'un ; ou effectuer une attaque à mains nues. Votre MJ peut autoriser d'autres tâches simples. Votre trompe ne peut pas manier d'armes ou de boucliers ni effectuer d'actions nécessitant une grande précision, comme utiliser des outils ou des objets magiques ou effectuer les composantes somatiques d'un sort."
+      },
+      {
+        "index": "keen-smell",
+        "name": "Odorat aiguisé",
+        "desc": "Grâce à la sensibilité de votre trompe, vous avez l'avantage aux tests de Sagesse (Perception), de Sagesse (Survie) et d'Intelligence (Investigation) qui font appel à l'odorat."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun et le loxodon.",
+    "source": "Guildmasters' Guide to Ravnica",
+    "source_page": 17
+  },
+  {
+    "index": "lupin",
+    "name": "Lupin",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "feral-pounce",
+        "name": "Bond féroce",
+        "desc": "Vos attaques à mains nues infligent des dégâts tranchants au lieu de dégâts contondants. De plus, lorsque vous touchez une créature avec une attaque à mains nues dans le cadre de l'action Attaque à votre tour, vous pouvez utiliser à la fois les options Dégâts et Bousculade. Vous ne pouvez bénéficier de cet avantage qu'une fois par tour."
+      },
+      {
+        "index": "howl",
+        "name": "Hurlement",
+        "desc": "Par une action bonus, vous poussez un hurlement surnaturel. Chaque créature de votre choix dans un rayon de 4,5 mètres doit réussir un jet de sauvegarde de Sagesse (DD 8 + votre modificateur de Constitution + votre bonus de maîtrise), sans quoi elle subit un désavantage aux jets d'attaque et aux jets de sauvegarde jusqu'au début de votre prochain tour. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "werewolf-instincts",
+        "name": "Instincts lupins",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, au choix : Perception, Discrétion ou Survie."
+      }
+    ],
+    "source": "Ravenloft: The Horrors Within",
+    "source_page": 30
+  },
+  {
+    "index": "minotaur",
+    "name": "Minotaure",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "horns",
+        "name": "Cornes",
+        "desc": "Vous possédez des cornes que vous pouvez utiliser pour effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d6 + votre modificateur de Force de dégâts perforants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "goring-rush",
+        "name": "Charge encornée",
+        "desc": "Immédiatement après avoir effectué l'action Foncer à votre tour et parcouru au moins 6 mètres, vous pouvez effectuer une attaque de corps à corps avec vos cornes par une action bonus."
+      },
+      {
+        "index": "hammering-horns",
+        "name": "Cornes fracassantes",
+        "desc": "Immédiatement après avoir touché une créature avec une attaque de corps à corps dans le cadre de l'action Attaque à votre tour, vous pouvez tenter de repousser la cible avec vos cornes par une action bonus. La cible doit se trouver à 1,5 mètre ou moins de vous et ne peut pas être de plus d'une catégorie de taille supérieure à la vôtre. Elle doit réussir un jet de sauvegarde de Force (DD 8 + votre bonus de maîtrise + votre modificateur de Force), sans quoi vous la repoussez jusqu'à 3 mètres."
+      },
+      {
+        "index": "labyrinthine-recall",
+        "name": "Mémoire labyrinthique",
+        "desc": "Vous connaissez toujours la direction du nord et avez l'avantage aux tests de Sagesse (Survie) visant à vous orienter ou à suivre une piste."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 27
+  },
+  {
+    "index": "orc",
+    "name": "Orc",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "adrenaline-rush",
+        "name": "Poussée d'adrénaline",
+        "desc": "Vous pouvez effectuer l'action Foncer par une action bonus. Lorsque vous le faites, vous gagnez un nombre de points de vie temporaires égal à votre bonus de maîtrise. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos court ou long."
+      },
+      {
+        "index": "darkvision-36m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 36 mètres."
+      },
+      {
+        "index": "relentless-endurance",
+        "name": "Endurance implacable",
+        "desc": "Lorsque vous tombez à 0 point de vie sans être tué sur le coup, vous pouvez tomber à 1 point de vie à la place. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 195
+  },
+  {
+    "index": "owlin",
+    "name": "Hiboulin",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-36m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 36 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "flight",
+        "name": "Vol",
+        "desc": "Grâce à vos ailes, vous possédez une vitesse de vol égale à votre vitesse de déplacement au sol. Vous ne pouvez pas utiliser cette vitesse de vol si vous portez une armure intermédiaire ou lourde."
+      },
+      {
+        "index": "silent-feathers",
+        "name": "Plumage silencieux",
+        "desc": "Vous maîtrisez la compétence Discrétion."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Strixhaven: A Curriculum of Chaos",
+    "source_page": 29
+  },
+  {
+    "index": "plasmoid",
+    "name": "Plasmoïde",
+    "type": "Vase",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "amorphous",
+        "name": "Informe",
+        "desc": "Vous pouvez vous faufiler dans un espace d'à peine 2,5 centimètres de largeur, à condition de ne rien porter ni transporter. Vous avez l'avantage aux tests de caractéristique que vous effectuez pour commencer ou échapper à une lutte."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "hold-breath",
+        "name": "Retenir sa respiration",
+        "desc": "Vous pouvez retenir votre respiration pendant 1 heure."
+      },
+      {
+        "index": "natural-resilience",
+        "name": "Résilience naturelle",
+        "desc": "Vous avez la résistance aux dégâts d'acide et de poison, ainsi que l'avantage aux jets de sauvegarde contre l'état empoisonné."
+      },
+      {
+        "index": "shape-self",
+        "name": "Modeler son corps",
+        "desc": "Par une action, vous pouvez remodeler votre corps pour vous donner une tête, un ou deux bras, une ou deux jambes ainsi que des mains et des pieds rudimentaires, ou reprendre la forme d'une masse dépourvue de membres. Sous une forme humanoïde, vous pouvez porter des vêtements et une armure conçus pour un Humanoïde de votre taille. Par une action bonus, vous pouvez faire pousser un pseudopode d'une largeur maximale de 15 centimètres et d'une longueur maximale de 3 mètres, ou le réabsorber. Dans le cadre de cette même action bonus, vous pouvez utiliser le pseudopode pour manipuler un objet, ouvrir ou fermer une porte ou un contenant, ou prendre ou déposer un objet Très Petit. Le pseudopode n'a pas d'organes sensoriels, ne peut pas attaquer ni activer d'objets magiques, et ne peut pas soulever plus de 10 livres."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Astral Adventurer's Guide",
+    "source_page": 14
+  },
+  {
+    "index": "reborn",
+    "name": "Ressuscité",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "escaped-death",
+        "name": "Échappé à la mort",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde contre la mort."
+      },
+      {
+        "index": "everlasting",
+        "name": "Éternel",
+        "desc": "La déshydratation, la malnutrition et la suffocation ne vous font pas gagner de niveaux d'épuisement. Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous consacrez ce temps à un état inactif et immobile, durant lequel vous restez conscient."
+      },
+      {
+        "index": "knowledge-from-a-past-life",
+        "name": "Savoir d'une vie antérieure",
+        "desc": "Vous maîtrisez une compétence de votre choix. De plus, lorsque vous échouez à un test de caractéristique, vous pouvez lancer 1d6 et ajouter le résultat au test, ce qui peut transformer l'échec en réussite. Vous pouvez utiliser ce bénéfice un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+      },
+      {
+        "index": "strange-endurance",
+        "name": "Endurance étrange",
+        "desc": "Vous avez la résistance à l'un des types de dégâts suivants, au choix : froid, nécrotique ou poison.",
+        "options": [
+          {
+            "index": "cold",
+            "name": "Froid"
+          },
+          {
+            "index": "necrotic",
+            "name": "Nécrotique"
+          },
+          {
+            "index": "poison",
+            "name": "Poison"
+          }
+        ]
+      }
+    ],
+    "source": "Ravenloft: The Horrors Within",
+    "source_page": 31
+  },
+  {
+    "index": "satyr",
+    "name": "Satyre",
+    "type": "Fée",
+    "size": "Moyenne",
+    "speed": 10.5,
+    "traits": [
+      {
+        "index": "ram",
+        "name": "Bélier",
+        "desc": "Vous pouvez utiliser votre tête et vos cornes pour effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d6 + votre modificateur de Force de dégâts contondants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "magic-resistance",
+        "name": "Résistance à la magie",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde contre les sorts."
+      },
+      {
+        "index": "mirthful-leaps",
+        "name": "Bond joyeux",
+        "desc": "Chaque fois que vous effectuez un saut en longueur ou en hauteur, vous pouvez lancer 1d8 et ajouter au résultat de votre saut une distance en mètres égale à 0,3 fois le nombre obtenu, même si vous effectuez un saut sans élan. Cette distance supplémentaire utilise votre déplacement normalement."
+      },
+      {
+        "index": "reveler",
+        "name": "Fêtard",
+        "desc": "Vous maîtrisez les compétences Représentation et Persuasion, ainsi qu'un instrument de musique de votre choix."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 29
+  },
+  {
+    "index": "sea-elf",
+    "name": "Elfe des mers",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "swim_speed": 9,
+    "traits": [
+      {
+        "index": "elf-creature-type",
+        "name": "Nature elfique",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un elfe pour tout prérequis ou effet nécessitant d'être un elfe."
+      },
+      {
+        "index": "child-of-the-sea",
+        "name": "Enfant de la mer",
+        "desc": "Vous pouvez respirer aussi bien l'air que l'eau, et vous avez la résistance aux dégâts de froid."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé qui vous affecte."
+      },
+      {
+        "index": "friend-of-the-sea",
+        "name": "Ami de la mer",
+        "desc": "Les animaux aquatiques ont une affinité extraordinaire avec votre peuple. Vous pouvez communiquer des idées simples à toute Bête qui possède une vitesse de nage. Elle comprend vos paroles, mais vous ne pouvez pas la comprendre en retour."
+      },
+      {
+        "index": "keen-senses",
+        "name": "Sens aiguisés",
+        "desc": "Vous maîtrisez la compétence Perception."
+      },
+      {
+        "index": "trance",
+        "name": "Transe",
+        "desc": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous consacrez ce temps à une méditation semblable à une transe, durant laquelle vous restez conscient. À la fin de cette transe, vous pouvez acquérir la maîtrise de deux armes ou outils de votre choix figurant dans le Manuel des joueurs et que vous ne maîtrisez pas déjà. Vous acquérez ces maîtrises en puisant dans la mémoire elfique commune et les conservez jusqu'à la fin de votre prochain repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 30
+  },
+  {
+    "index": "shadar-kai",
+    "name": "Shadar-kaï",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "traits": [
+      {
+        "index": "elf-creature-type",
+        "name": "Nature elfique",
+        "desc": "Vous êtes un Humanoïde. Vous êtes également considéré comme un elfe pour tout prérequis ou effet nécessitant d'être un elfe."
+      },
+      {
+        "index": "blessing-of-the-raven-queen",
+        "name": "Bénédiction de la Reine Corneille",
+        "desc": "Par une action bonus, vous pouvez vous téléporter magiquement sur une distance maximale de 9 mètres vers un espace inoccupé que vous voyez. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long. À partir du niveau 3, lorsque vous vous téléportez avec ce trait, vous gagnez la résistance à tous les dégâts jusqu'au début de votre prochain tour. Pendant cette durée, vous avez une apparence fantomatique et translucide."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "fey-ancestry",
+        "name": "Ascendance féerique",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état charmé qui vous affecte."
+      },
+      {
+        "index": "keen-senses",
+        "name": "Sens aiguisés",
+        "desc": "Vous maîtrisez la compétence Perception."
+      },
+      {
+        "index": "necrotic-resistance",
+        "name": "Résistance nécrotique",
+        "desc": "Vous avez la résistance aux dégâts nécrotiques."
+      },
+      {
+        "index": "trance",
+        "name": "Transe",
+        "desc": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous consacrez ce temps à une méditation semblable à une transe, durant laquelle vous restez conscient. À la fin de cette transe, vous pouvez acquérir la maîtrise de deux armes ou outils de votre choix figurant dans le Manuel des joueurs et que vous ne maîtrisez pas déjà. Vous acquérez ces maîtrises en puisant dans la mémoire elfique commune et les conservez jusqu'à la fin de votre prochain repos long."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 31
+  },
+  {
+    "index": "shifter",
+    "name": "Féral",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,6 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "bestial-instincts",
+        "name": "Instincts bestiaux",
+        "desc": "Vous maîtrisez l'une des compétences suivantes, au choix : Acrobaties, Athlétisme, Intimidation ou Survie."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "shifting",
+        "name": "Transformation",
+        "desc": "Par une action bonus, vous pouvez prendre une apparence plus bestiale pendant 1 minute, ou jusqu'à ce que vous repreniez votre apparence normale par une action bonus. Lorsque vous vous transformez, vous gagnez des points de vie temporaires égaux à deux fois votre bonus de maîtrise. Vous pouvez vous transformer un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long. Chaque fois que vous vous transformez, vous bénéficiez de l'une des options suivantes, choisie lorsque vous choisissez cette espèce.",
+        "options": [
+          {
+            "index": "beasthide",
+            "name": "Peau bestiale",
+            "desc": "Vous gagnez 1d6 points de vie temporaires supplémentaires. Tant que vous êtes transformé, vous bénéficiez d'un bonus de +1 à la CA."
+          },
+          {
+            "index": "longtooth",
+            "name": "Longues canines",
+            "desc": "Lorsque vous vous transformez, puis par une action bonus à chacun de vos autres tours tant que vous êtes transformé, vous pouvez utiliser vos crocs allongés pour effectuer une attaque à mains nues. Si elle touche, elle inflige 1d6 + votre modificateur de Force de dégâts perforants, au lieu des dégâts normaux d'une attaque à mains nues."
+          },
+          {
+            "index": "swiftstride",
+            "name": "Foulée rapide",
+            "desc": "Tant que vous êtes transformé, votre vitesse augmente de 3 mètres. De plus, lorsqu'une créature termine son tour à 1,5 mètre ou moins de vous, vous pouvez utiliser votre réaction pour vous déplacer jusqu'à 3 mètres. Ce déplacement ne provoque pas d'attaques d'opportunité."
+          },
+          {
+            "index": "wildhunt",
+            "name": "Chasse sauvage",
+            "desc": "Tant que vous êtes transformé, vous avez l'avantage aux tests de Sagesse. De plus, aucune créature située dans un rayon de 9 mètres ne peut avoir l'avantage à un jet d'attaque contre vous, sauf si vous subissez l'état neutralisé."
+          }
+        ]
+      }
+    ],
+    "source": "Eberron: Forge of the Artificer",
+    "source_page": 37
+  },
+  {
+    "index": "tabaxi",
+    "name": "Tabaxi",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "climb_speed": 9,
+    "traits": [
+      {
+        "index": "cats-claws",
+        "name": "Griffes de chat",
+        "desc": "Vous pouvez utiliser vos griffes pour effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d6 + votre modificateur de Force de dégâts tranchants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "cats-talent",
+        "name": "Talent félin",
+        "desc": "Vous maîtrisez les compétences Perception et Discrétion."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "feline-agility",
+        "name": "Agilité féline",
+        "desc": "Vos réflexes et votre agilité vous permettent de vous déplacer par une brusque accélération. Lorsque vous vous déplacez à votre tour en combat, vous pouvez doubler votre vitesse jusqu'à la fin du tour. Une fois ce trait utilisé, vous ne pouvez plus l'utiliser avant d'avoir effectué un tour durant lequel vous vous déplacez de 0 mètre."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 33
+  },
+  {
+    "index": "thri-kreen",
+    "name": "Thri-kreen",
+    "type": "Monstruosité",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "chameleon-carapace",
+        "name": "Carapace caméléon",
+        "desc": "Lorsque vous ne portez pas d'armure, votre carapace vous confère une CA de base égale à 13 + votre modificateur de Dextérité. Par une action, vous pouvez changer la couleur de votre carapace pour l'assortir à la couleur et à la texture de votre environnement, ce qui vous donne l'avantage aux tests de Dextérité (Discrétion) effectués pour vous cacher dans cet environnement."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "secondary-arms",
+        "name": "Bras secondaires",
+        "desc": "Vous possédez deux bras secondaires, légèrement plus petits, situés sous votre paire de bras principale. Ils peuvent manipuler un objet, ouvrir ou fermer une porte ou un contenant, prendre ou déposer un objet Très Petit, ou manier une arme dotée de la propriété légère."
+      },
+      {
+        "index": "sleepless",
+        "name": "Sans sommeil",
+        "desc": "Vous n'avez pas besoin de dormir et pouvez rester conscient pendant un repos long, mais vous devez tout de même vous abstenir de toute activité fatigante pour en bénéficier."
+      },
+      {
+        "index": "thri-kreen-telepathy",
+        "name": "Télépathie thri-kreen",
+        "desc": "Sans l'aide de la magie, vous ne pouvez pas parler les langues autres que le thri-kreen que vous connaissez ; vous communiquez plutôt par télépathie. Vous pouvez transmettre magiquement vos pensées à des créatures consentantes situées à 36 mètres ou moins de vous. Une créature contactée n'a pas besoin de partager une langue avec vous pour comprendre vos pensées, mais elle doit comprendre au moins une langue. Le lien télépathique est rompu si vous ou la créature vous éloignez à plus de 36 mètres l'un de l'autre, si l'un de vous subit l'état neutralisé ou si l'un de vous met fin mentalement au contact, sans action."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Astral Adventurer's Guide",
+    "source_page": 15
+  },
+  {
+    "index": "tiefling",
+    "name": "Tieffelin",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,9 à 1,2 m) ou Moyenne (environ 1,2 à 2,1 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous avez la vision dans le noir sur une portée de 18 mètres."
+      },
+      {
+        "index": "fiendish-legacy",
+        "name": "Héritage fiélon",
+        "desc": "Vous êtes le dépositaire d'un héritage qui vous confère des pouvoirs surnaturels. Choisissez un héritage fiélon et obtenez son avantage de niveau 1. Aux niveaux 3 et 5, vous apprenez le sort de niveau supérieur indiqué pour cet héritage. Vous avez toujours ce sort préparé, pouvez le lancer une fois sans emplacement de sort et récupérez cette possibilité après un repos long. Vous pouvez également lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts.",
+        "options": [
+          {
+            "index": "abyssal",
+            "name": "Abyssal",
+            "level_1": "Vous avez la résistance aux dégâts de poison et vous connaissez le tour de magie aspersion de poison.",
+            "level_3": "Rayon maladif",
+            "level_5": "Immobilisation de personne"
+          },
+          {
+            "index": "chthonic",
+            "name": "Chthonien",
+            "level_1": "Vous avez la résistance aux dégâts nécrotiques et vous connaissez le tour de magie toucher glacial.",
+            "level_3": "Fausse vie",
+            "level_5": "Rayon d'affaiblissement"
+          },
+          {
+            "index": "infernal",
+            "name": "Infernal",
+            "level_1": "Vous avez la résistance aux dégâts de feu et vous connaissez le tour de magie trait de feu.",
+            "level_3": "Châtiment brûlant",
+            "level_5": "Ténèbres"
+          }
+        ]
+      },
+      {
+        "index": "otherworldly-presence",
+        "name": "Présence surnaturelle",
+        "desc": "Vous connaissez le tour de magie thaumaturgie. Lorsque vous le lancez avec ce trait, il utilise la même caractéristique d'incantation que celle choisie pour votre Héritage fiélon."
+      }
+    ],
+    "source": "Player's Handbook (2024)",
+    "source_page": 197
+  },
+  {
+    "index": "tortle",
+    "name": "Torte",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "claws",
+        "name": "Griffes",
+        "desc": "Vous possédez des griffes que vous pouvez utiliser pour effectuer des attaques à mains nues. Lorsque vous touchez avec elles, l'attaque inflige 1d6 + votre modificateur de Force de dégâts tranchants, au lieu des dégâts contondants habituels d'une attaque à mains nues."
+      },
+      {
+        "index": "hold-breath",
+        "name": "Retenir sa respiration",
+        "desc": "Vous pouvez retenir votre respiration pendant un maximum de 1 heure."
+      },
+      {
+        "index": "natural-armor",
+        "name": "Armure naturelle",
+        "desc": "Votre carapace vous confère une CA de base de 17, que votre modificateur de Dextérité n'affecte pas. Vous ne pouvez pas porter d'armure légère, intermédiaire ou lourde, mais vous pouvez bénéficier normalement du bonus d'un bouclier."
+      },
+      {
+        "index": "natures-intuition",
+        "name": "Intuition naturelle",
+        "desc": "Grâce à votre lien mystique avec la nature, vous maîtrisez l'une des compétences suivantes, au choix : Dressage, Médecine, Nature, Perception, Discrétion ou Survie."
+      },
+      {
+        "index": "shell-defense",
+        "name": "Défense de la carapace",
+        "desc": "Par une action, vous pouvez vous retirer dans votre carapace. Jusqu'à ce que vous en sortiez, vous bénéficiez d'un bonus de +4 à la CA et de l'avantage aux jets de sauvegarde de Force et de Constitution. Tant que vous êtes dans votre carapace, vous êtes à terre, votre vitesse est de 0 et ne peut pas augmenter, vous avez un désavantage aux jets de sauvegarde de Dextérité, vous ne pouvez pas effectuer de réactions et la seule action que vous pouvez effectuer est une action bonus pour sortir de votre carapace."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 34
+  },
+  {
+    "index": "triton",
+    "name": "Triton",
+    "type": "Humanoïde",
+    "size": "Moyenne",
+    "speed": 9,
+    "swim_speed": 9,
+    "traits": [
+      {
+        "index": "amphibious",
+        "name": "Amphibie",
+        "desc": "Vous pouvez respirer aussi bien l'air que l'eau."
+      },
+      {
+        "index": "control-air-and-water",
+        "name": "Contrôle de l'air et de l'eau",
+        "desc": "Vous pouvez lancer le sort brouillard avec ce trait. À partir du niveau 3, vous pouvez aussi lancer bourrasque avec ce trait, et à partir du niveau 5, marche sur l'eau. Après avoir lancé l'un de ces sorts avec ce trait, vous ne pouvez plus relancer ce même sort avec ce trait avant d'avoir terminé un repos long. Vous pouvez également lancer ces sorts en dépensant un emplacement de sort de niveau approprié. Choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts lorsque vous choisissez cette espèce."
+      },
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "emissary-of-the-sea",
+        "name": "Émissaire de la mer",
+        "desc": "Vous pouvez communiquer des idées simples à toute Bête, tout Élémentaire ou toute Monstruosité possédant une vitesse de nage. Cette créature comprend vos paroles, mais vous ne pouvez pas la comprendre en retour."
+      },
+      {
+        "index": "guardian-of-the-depths",
+        "name": "Gardien des profondeurs",
+        "desc": "Adapté aux profondeurs glaciales de l'océan, vous avez la résistance aux dégâts de froid."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 35
+  },
+  {
+    "index": "warforged",
+    "name": "Forgelier",
+    "type": "Artificiel",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce : Petite (environ 0,9 à 1,2 m) ou Moyenne (environ 1,8 à 2,4 m).",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "construct-resilience",
+        "name": "Résilience artificielle",
+        "desc": "Vous avez la résistance aux dégâts de poison ainsi que l'avantage aux jets de sauvegarde pour éviter ou mettre fin à l'état empoisonné."
+      },
+      {
+        "index": "integrated-protection",
+        "name": "Protection intégrée",
+        "desc": "Vous bénéficiez d'un bonus de +1 à la CA. De plus, tant que vous êtes vivant, l'armure que vous avez revêtue ne peut pas être retirée contre votre gré."
+      },
+      {
+        "index": "sentrys-rest",
+        "name": "Repos de sentinelle",
+        "desc": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 6 heures si vous consacrez ce temps à un état inactif et immobile. Pendant ce temps, vous semblez inerte, mais restez conscient."
+      },
+      {
+        "index": "specialized-design",
+        "name": "Conception spécialisée",
+        "desc": "Vous maîtrisez une compétence et un outil de votre choix."
+      },
+      {
+        "index": "tireless",
+        "name": "Infatigable",
+        "desc": "La déshydratation, la malnutrition et la suffocation ne vous font pas gagner de niveaux d'épuisement."
+      }
+    ],
+    "source": "Eberron: Forge of the Artificer",
+    "source_page": 38
+  },
+  {
+    "index": "yuan-ti",
+    "name": "Yuan-Ti",
+    "type": "Humanoïde",
+    "size_options": {
+      "desc": "Choisissez une taille lorsque vous choisissez cette espèce.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Petite"
+          },
+          {
+            "option_type": "size",
+            "size": "Moyenne"
+          }
+        ]
+      }
+    },
+    "speed": 9,
+    "traits": [
+      {
+        "index": "darkvision-18m",
+        "name": "Vision dans le noir",
+        "desc": "Vous voyez dans une lumière faible à 18 mètres comme s'il s'agissait d'une lumière vive, et dans l'obscurité comme s'il s'agissait d'une lumière faible. Dans l'obscurité, vous ne distinguez les couleurs que sous forme de nuances de gris."
+      },
+      {
+        "index": "magic-resistance",
+        "name": "Résistance à la magie",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde contre les sorts."
+      },
+      {
+        "index": "poison-resilience",
+        "name": "Résilience au poison",
+        "desc": "Vous avez l'avantage aux jets de sauvegarde que vous effectuez pour éviter ou mettre fin à l'état empoisonné. Vous avez également la résistance aux dégâts de poison."
+      },
+      {
+        "index": "serpentine-spellcasting",
+        "name": "Incantation serpentine",
+        "desc": "Vous connaissez le tour de magie aspersion de poison. Vous pouvez lancer le sort amitié avec les animaux un nombre illimité de fois avec ce trait, mais vous ne pouvez cibler que des serpents. À partir du niveau 3, vous pouvez également lancer suggestion avec ce trait. Après l'avoir lancé, vous ne pouvez plus le faire avant d'avoir terminé un repos long. Vous pouvez également lancer ce sort en dépensant un emplacement de sort de niveau 2 ou supérieur. Choisissez l'Intelligence, la Sagesse ou le Charisme comme caractéristique d'incantation pour ces sorts lorsque vous choisissez cette espèce."
+      }
+    ],
+    "languages": "Vous pouvez parler, lire et écrire le commun ainsi qu'une autre langue convenue avec votre MJ et adaptée à votre personnage.",
+    "source": "Mordenkainen Presents: Monsters of the Multiverse",
+    "source_page": 36
+  }
+]
